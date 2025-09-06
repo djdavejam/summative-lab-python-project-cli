@@ -1,0 +1,23 @@
+# Project Management CLI Tool Requirements
+# Core dependencies for the CLI application
+
+# CLI and argument parsing
+argparse
+
+# Data handling and serialization  
+# (json is built-in to Python standard library)
+
+# Date and time handling
+# (datetime is built-in to Python standard library)
+
+# File system operations
+# (pathlib is built-in to Python standard library)
+
+# Type hints
+typing
+
+# Development dependencies (optional)
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=22.0.0
+flake8>=5.0.0
